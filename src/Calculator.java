@@ -25,10 +25,10 @@ public class Calculator implements ActionListener{
 	int calculation;
 	
 	public Calculator(){
-        jf=new JFrame("calculator");
+        jf=new JFrame("Smart Calculator");
         jf.setBounds(0, 0, 500, 550);
         jf.setLayout(null);
-        jf.getContentPane().setBackground(Color.BLACK);
+        jf.getContentPane().setBackground(new Color(40,40,40));
 
 
         DisplayLabel=new JLabel();
@@ -70,7 +70,7 @@ public class Calculator implements ActionListener{
         plusbutton.setBounds(290, 150, 75, 70);
         plusbutton.setFont(new Font("arial", Font.PLAIN ,30));
         plusbutton.addActionListener(this);
-        plusbutton.setBackground(Color.YELLOW);
+        plusbutton.setBackground(Color.lightGray);
         plusbutton.setOpaque(true);
         jf.add(plusbutton);
         
@@ -78,7 +78,7 @@ public class Calculator implements ActionListener{
         minbutton.setBounds(385, 150, 75, 70);
         minbutton.setFont(new Font("arial", Font.PLAIN ,35));
         minbutton.addActionListener(this);
-        minbutton.setBackground(Color.YELLOW);
+        minbutton.setBackground(Color.lightGray);
         minbutton.setOpaque(true);
         jf.add(minbutton);
 
@@ -111,7 +111,7 @@ public class Calculator implements ActionListener{
         mulbutton.setBounds(290, 240, 170, 70);
         mulbutton.setFont(new Font("arial", Font.PLAIN ,30));
         mulbutton.addActionListener(this);
-        mulbutton.setBackground(Color.YELLOW);
+        mulbutton.setBackground(Color.lightGray);
         mulbutton.setOpaque(true);
         jf.add(mulbutton);
         
@@ -145,7 +145,7 @@ public class Calculator implements ActionListener{
         subbutton.setBounds(290, 330, 170, 70);
         subbutton.setFont(new Font("arial", Font.PLAIN ,30));
         subbutton.addActionListener(this);
-        subbutton.setBackground(Color.YELLOW);
+        subbutton.setBackground(Color.lightGray);
         subbutton.setOpaque(true);
         jf.add(subbutton);
 
@@ -178,7 +178,7 @@ public class Calculator implements ActionListener{
         clearbutton.setBounds(290, 420, 170, 70);
         clearbutton.setFont(new Font("sans-serif", Font.PLAIN ,25));
         clearbutton.addActionListener(this);
-        clearbutton.setBackground(Color.RED);
+        clearbutton.setBackground(Color.pink);
         clearbutton.setOpaque(true);
         jf.add(clearbutton);
         
